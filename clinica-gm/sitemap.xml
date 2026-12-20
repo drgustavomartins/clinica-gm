@@ -78,7 +78,7 @@
   <!-- Indices (blog e orientacoes) -->
   <url>
     <loc>https://www.clinicagustavomartins.com.br/blog</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -552,6 +552,24 @@
   <url>
     <loc>https://www.clinicagustavomartins.com.br/blog/tratamento-hematoma-pos-procedimento</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicagustavomartins.com.br/blog/colageno-regiao-dos-olhos</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicagustavomartins.com.br/blog/harmonizacao-glutea</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicagustavomartins.com.br/blog/harmonizacao-peniana-passo-a-passo</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
