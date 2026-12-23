@@ -150,6 +150,14 @@
     'lobuloplastia-cirurgica': {
       nome: 'Lobuloplastia Cirurgica',
       resumo: 'Cuidado com a cicatriz no lobulo\nRetirada de pontos nao reabsorviveis em 7 dias\nEvitar brincos por pelo menos 30 dias\nProtetor solar na cicatriz apos liberacao'
+    },
+    'preenchimento-gluteo': {
+      nome: 'Preenchimento de Glúteo',
+      resumo: 'Sem treino por 14 dias\nEvite ficar sentado por longos períodos nos primeiros dias\nSem piscina, mar, sauna e sol forte por 21 dias\nNão massagear por conta própria\nFalta de ar ou dor no peito: ligue 192 na hora'
+    },
+    'bioestimulador-gluteo': {
+      nome: 'Bioestimulador de Glúteo',
+      resumo: 'Sem exercício intenso por 48h\nTreino pesado de glúteo só após a primeira semana\nEvitar sol direto e calor por 48h\nMassagem apenas se eu orientar\nResultado progressivo em 2 a 3 meses'
     }
   };
 
